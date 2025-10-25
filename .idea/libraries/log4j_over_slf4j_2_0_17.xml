@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="log4j-over-slf4j-2.0.17">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/llibs/Slf4j - jars/log4j-over-slf4j-2.0.17.jar!/" />
+      <root url="jar://$USER_HOME$/llibs/Slf4j - jars/slf4j-api-2.0.17.jar!/" />
+      <root url="jar://$USER_HOME$/llibs/Slf4j - jars/slf4j-simple-2.0.17.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
